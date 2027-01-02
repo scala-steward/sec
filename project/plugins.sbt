@@ -1,5 +1,5 @@
-addSbtPlugin("org.typelevel" % "sbt-typelevel"         % "0.8.7")
-addSbtPlugin("org.typelevel" % "sbt-typelevel-mergify" % "0.8.7")
+addSbtPlugin("org.typelevel" % "sbt-typelevel"         % "0.8.8")
+addSbtPlugin("org.typelevel" % "sbt-typelevel-mergify" % "0.8.8")
 addSbtPlugin("org.typelevel" % "sbt-fs2-grpc"          % "3.2.0")
 addSbtPlugin("io.spray"      % "sbt-revolver"          % "0.10.0")
 addSbtPlugin("com.eed3si9n"  % "sbt-buildinfo"         % "0.14.0")
